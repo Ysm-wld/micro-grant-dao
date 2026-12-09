@@ -64,4 +64,4 @@ docs/demo/         browser walkthrough video
 DEMO.md            setup and verified workflow
 ```
 
-`contracts/GrantDAO.sol`, `scripts/deploy.js`, `frontend/demo-data.js`, `server.js`, and `docker-compose.yml` are legacy/unconnected to this runtime. See [`DEMO.md`](DEMO.md) for the supported startup process.
+`contracts/GrantDAO.sol`, `contracts/deploy.js`, `frontend/demo-data.js`, `server.js`, and `docker-compose.yml` are legacy/unconnected to this runtime. See [`DEMO.md`](DEMO.md) for the supported startup process.

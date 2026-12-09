@@ -27,7 +27,7 @@ services:
     image: node:20-alpine
     container_name: bc-lab1-deployer
     working_dir: /workspace/labs/lab1/blockchain
-    command: sh -c "apk add --no-cache gcompat && chmod +x /root/.cache/hardhat-nodejs/compilers-v2/linux-amd64/* && npm install && npx hardhat compile && npx hardhat run scripts/deploy.js --network localhost"
+    command: sh -c "apk add --no-cache gcompat && chmod +x /root/.cache/hardhat-nodejs/compilers-v2/linux-amd64/* && npm install && npx hardhat compile && npx hardhat run contracts/deploy.js --network localhost"
     environment:
       HARDHAT_NETWORK: localhost
       RPC_URL: http://chain:8545
@@ -107,7 +107,7 @@ services:
     image: node:20-alpine
     container_name: bc-lab3-deployer
     working_dir: /workspace/labs/lab3/blockchain
-    command: sh -c "apk add --no-cache gcompat && chmod +x /root/.cache/hardhat-nodejs/compilers-v2/linux-amd64/* && npm install && npx hardhat compile && npx hardhat run scripts/deploy.js --network localhost"
+    command: sh -c "apk add --no-cache gcompat && chmod +x /root/.cache/hardhat-nodejs/compilers-v2/linux-amd64/* && npm install && npx hardhat compile && npx hardhat run contracts/deploy.js --network localhost"
     environment:
       HARDHAT_NETWORK: localhost
       RPC_URL: http://chain:8545
@@ -154,7 +154,7 @@ services:
     image: node:20-alpine
     container_name: bc-lab4-deployer
     working_dir: /workspace/labs/lab4/blockchain
-    command: sh -c "apk add --no-cache gcompat && chmod +x /root/.cache/hardhat-nodejs/compilers-v2/linux-amd64/* && npm install && npx hardhat compile && npx hardhat run scripts/deploy.js --network localhost"
+    command: sh -c "apk add --no-cache gcompat && chmod +x /root/.cache/hardhat-nodejs/compilers-v2/linux-amd64/* && npm install && npx hardhat compile && npx hardhat run contracts/deploy.js --network localhost"
     environment:
       HARDHAT_NETWORK: localhost
       RPC_URL: http://chain:8545
@@ -200,7 +200,7 @@ services:
     image: node:20-alpine
     container_name: bc-lab5-deployer
     working_dir: /workspace/labs/lab5/blockchain
-    command: sh -c "apk add --no-cache gcompat && chmod +x /root/.cache/hardhat-nodejs/compilers-v2/linux-amd64/* && npm install && npx hardhat compile && npx hardhat run scripts/deploy.js --network localhost"
+    command: sh -c "apk add --no-cache gcompat && chmod +x /root/.cache/hardhat-nodejs/compilers-v2/linux-amd64/* && npm install && npx hardhat compile && npx hardhat run contracts/deploy.js --network localhost"
     environment:
       HARDHAT_NETWORK: localhost
       RPC_URL: http://chain:8545
